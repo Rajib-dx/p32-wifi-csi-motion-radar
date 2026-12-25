@@ -1,4 +1,3 @@
-Save this as `README.md` in the root directory of `D:\MySpace\esp32_csi_radar`. It matches your exact Station Mode (`WIFI_MODE_STA`) firmware, `src/secrets.h` setup, ESP-IDF 6.0.1 / PlatformIO configuration, `COM5` at `921600` baud, and the multithreaded auto-calibrating Python DSP visualizer.
 
 ```markdown
 # ESP32 Wi-Fi CSI Human Presence & Motion Radar
